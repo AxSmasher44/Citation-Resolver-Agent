@@ -94,8 +94,10 @@ def main(argv: list[str] | None = None) -> int:
         print(f"\nresults: {path}\nscore:   python -m resolver.score {path} {args.batch}")
         print("logs:    python -m resolver.show <case id, e.g. c17>   or   python -m resolver.show --list 30")
         return 0
-    print(format_result(resolve(args.text)))   # the full JSON result is in the run log
-    return 0
+    out = resolve(args.text)
+    print(format_result(out))   # the full JSON result is in the run log
+    # an answer (including "not found" / "can't tell") is success; a failed run is not
+    return 0 if out.get("status") in ("resolved", "not_found", "ambiguous") else 1
 
 
 if __name__ == "__main__":
