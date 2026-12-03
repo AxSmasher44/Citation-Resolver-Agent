@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# Run the agent from the project's own environment.
+#   ./resolve "citation text"            resolve one citation
+#   ./resolve --batch cases/test_set.jsonl
+#   ./resolve show <run name|--latest>   print a run's log as readable steps
+#   ./resolve score <results.jsonl>      score a batch against cases/test_set.jsonl
+set -euo pipefail
+cd "$(dirname "$0")"
+if [ ! -x .venv/bin/python ]; then
+  echo "Run ./setup.sh first." >&2
+  exit 1
+fi
+case "${1:-}" in
+  show)  shift; exec .venv/bin/python -m resolver.show "$@" ;;
+  score) shift; exec .venv/bin/python -m resolver.score "$1" "${2:-cases/test_set.jsonl}" ;;
+  *)     exec .venv/bin/python -m resolver "$@" ;;
+esac

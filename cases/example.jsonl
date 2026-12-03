@@ -1,0 +1,4 @@
+# Example cases only, NOT the 20+ test set. Expected identifiers were checked live against Crossref / arXiv.
+{"id": "attention-mixed", "input": "transformer models with attention mechanisms, attention is all you need vasvani", "expected": [{"id_type": "arxiv", "id": "1706.03762"}], "notes": "Crossref returns only 2025 reposts; the original is on arXiv"}
+{"id": "resnet-clean", "input": "He Zhang Ren Sun. Deep residual learning for image recognition. CVPR 2016", "expected": [{"id_type": "doi", "id": "10.1109/cvpr.2016.90"}]}
+{"id": "lstm-degraded", "input": "hochreiter lstm 1997 long short term memory", "expected": [{"id_type": "doi", "id": "10.1162/neco.1997.9.8.1735"}]}

@@ -1,0 +1,74 @@
+# Citation resolver configuration.
+# Values marked UNTUNED are starting points to be measured on the test cases.
+
+[model]
+provider = "gemini"            # only "gemini" is implemented (google-genai, models.generate_content)
+name = "gemini-3.5-flash-lite"
+api_key_env = "GEMINI_API_KEY" # an env var with this name wins over the key file
+key_file = ".secrets/gemini_api_key"  # asked for once on the first run, saved here (owner-only, git-ignored)
+timeout_seconds = 60
+# Optional generation settings. Leave commented to use the model's defaults.
+# temperature = 0.0
+# max_output_tokens = 1024
+# Used only to reserve tokens before a call (prompt chars / 4 + this). UNTUNED.
+estimated_output_tokens = 512
+
+# The model's free-tier limits. REQUIRED when the model is set: 0 means "unknown",
+# and the agent refuses to call the model until every value is filled in.
+# Verify exact live values on https://aistudio.google.com/rate-limit for your project.
+[model.limits]
+rpm = 15     # requests per minute (verify in AI Studio Rate Limits)
+rpd = 500    # requests per day (verify in AI Studio Rate Limits)
+tpm = 250000 # tokens per minute (verify in AI Studio Rate Limits)
+tpd = -1     # tokens per day (-1 = no daily token limit)
+reset_timezone = "America/Los_Angeles"  # Gemini docs: daily quotas reset at midnight Pacific
+safety_margin = 0.95                    # use 95% of each published limit to maximize free-tier usage
+
+[crossref]
+base_url = "https://api.crossref.org/works"
+user_agent = "citation-resolver-agent/0.1"
+rows = 10
+timeout_seconds = 30
+
+[crossref.limits]              # Crossref public pool, filters and queries (Crossref docs)
+requests_per_second = 1
+concurrency = 1
+
+[arxiv]
+base_url = "https://export.arxiv.org/api/query"   # must be HTTPS
+min_interval_seconds = 3.0     # arXiv terms of use: one request every three seconds
+concurrency = 1                # arXiv terms of use: single connection
+max_results = 10
+timeout_seconds = 30
+
+[retry]                        # rate-limit / server-error retries (do not count as query rewrites)
+max_attempts = 4
+base_delay_seconds = 1.0
+max_delay_seconds = 30.0
+
+[agent]
+use_parse = true               # false = send the raw input string to the sources
+max_rewrites = 3               # one shared total per run, Crossref first, then arXiv
+duplicate_policy = "latest"    # latest | earliest | ambiguous
+cant_tell = "both"             # both | model | score
+min_accept_score = 0.75        # UNTUNED: "can't tell" below this score
+auto_accept_score = 0.90       # UNTUNED: one group at or above this is accepted by code, no model call
+year_slack = 1
+filter_title_similarity = 0.60 # UNTUNED: drop candidates below this title similarity
+author_similarity = 0.85       # UNTUNED: fuzzy surname match (handles small misspellings)
+rewrite_check_changes = true   # Phase 2 bug fix: a rewrite may relax/replace checks (false = the "before" behaviour)
+max_relaxations = 1            # relaxed checks allowed per run (year or first_author)
+arxiv_published_lookup = true  # Phase 2 feature: arXiv ID lookup, title-only arXiv retry, follow arXiv DOI to Crossref
+max_doi_lookups = 3            # Crossref DOI lookups per arXiv result set
+relaxed_title_similarity = 0.85 # UNTUNED: title bar for a record that only passes after a check was changed
+dedupe_title_similarity = 0.92 # UNTUNED: "probable" duplicate threshold
+dedupe_author_overlap = 0.5    # UNTUNED: share of author surnames that must match
+max_candidates_to_model = 8
+published_types = ["journal-article", "proceedings-article"]
+preprint_types = ["posted-content"]
+max_workers = 2                # parallel runs in a batch
+estimated_tokens_per_case = 0  # 0 = budget guard off. Set from measured runs (score.py prints tokens/run).
+
+[logging]
+dir = "runs"
+state_dir = ".state"           # daily rate-limit counters survive restarts here

@@ -1,0 +1,3108 @@
+{
+ "c17-alexnet-year-trap": {
+  "source_log": "c17-alexnet-year-trap-061814927712.jsonl",
+  "input": "Krizhevsky 2012 imagenet classification deep CNN NIPS",
+  "parsed": {
+   "raw": "Krizhevsky 2012 imagenet classification deep CNN NIPS",
+   "parsed_by": "model",
+   "topic": null,
+   "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+   "first_author": "Krizhevsky",
+   "authors": [
+    "Krizhevsky"
+   ],
+   "venue": "NIPS",
+   "year": 2012,
+   "corrections": [],
+   "uncertain": [
+    "title"
+   ],
+   "problems": []
+  },
+  "crossref_results": [
+   [
+    {
+     "source": "crossref",
+     "id": "10.1145/3065386",
+     "id_type": "doi",
+     "title": "ImageNet classification with deep convolutional neural networks",
+     "authors": [
+      "Krizhevsky",
+      "Sutskever",
+      "Hinton"
+     ],
+     "year": 2017,
+     "date": "2017-05-24",
+     "type": "journal-article",
+     "venue": "Communications of the ACM",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-642-21735-7_6",
+     "id_type": "doi",
+     "title": "Transforming Auto-Encoders",
+     "authors": [
+      "Hinton",
+      "Krizhevsky",
+      "Wang"
+     ],
+     "year": 2011,
+     "date": "2011",
+     "type": "book-chapter",
+     "venue": "Lecture Notes in Computer Science",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-642-21735-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1109/icra.2015.7139256",
+     "id_type": "doi",
+     "title": "Pedestrian detection with a Large-Field-Of-View deep network",
+     "authors": [
+      "Angelova",
+      "Krizhevsky",
+      "Vanhoucke"
+     ],
+     "year": 2015,
+     "date": "2015-05",
+     "type": "proceedings-article",
+     "venue": "2015 IEEE International Conference on Robotics and Automation (ICRA)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.5244/c.29.32",
+     "id_type": "doi",
+     "title": "Real-Time Pedestrian Detection with Deep Network Cascades",
+     "authors": [
+      "Angelova",
+      "Krizhevsky",
+      "Vanhoucke",
+      "Ogale",
+      "Ferguson"
+     ],
+     "year": 2015,
+     "date": "2015",
+     "type": "proceedings-article",
+     "venue": "Procedings of the British Machine Vision Conference 2015",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1177/0278364917710318",
+     "id_type": "doi",
+     "title": "Learning hand-eye coordination for robotic grasping with deep learning and large-scale data collection",
+     "authors": [
+      "Levine",
+      "Pastor",
+      "Krizhevsky",
+      "Ibarz",
+      "Quillen"
+     ],
+     "year": 2017,
+     "date": "2017-06-12",
+     "type": "journal-article",
+     "venue": "The International Journal of Robotics Research",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1145/3065386",
+     "id_type": "doi",
+     "title": "ImageNet classification with deep convolutional neural networks",
+     "authors": [
+      "Krizhevsky",
+      "Sutskever",
+      "Hinton"
+     ],
+     "year": 2017,
+     "date": "2017-05-24",
+     "type": "journal-article",
+     "venue": "Communications of the ACM",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-642-21735-7_6",
+     "id_type": "doi",
+     "title": "Transforming Auto-Encoders",
+     "authors": [
+      "Hinton",
+      "Krizhevsky",
+      "Wang"
+     ],
+     "year": 2011,
+     "date": "2011",
+     "type": "book-chapter",
+     "venue": "Lecture Notes in Computer Science",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-642-21735-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1109/icra.2015.7139256",
+     "id_type": "doi",
+     "title": "Pedestrian detection with a Large-Field-Of-View deep network",
+     "authors": [
+      "Angelova",
+      "Krizhevsky",
+      "Vanhoucke"
+     ],
+     "year": 2015,
+     "date": "2015-05",
+     "type": "proceedings-article",
+     "venue": "2015 IEEE International Conference on Robotics and Automation (ICRA)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.5244/c.29.32",
+     "id_type": "doi",
+     "title": "Real-Time Pedestrian Detection with Deep Network Cascades",
+     "authors": [
+      "Angelova",
+      "Krizhevsky",
+      "Vanhoucke",
+      "Ogale",
+      "Ferguson"
+     ],
+     "year": 2015,
+     "date": "2015",
+     "type": "proceedings-article",
+     "venue": "Procedings of the British Machine Vision Conference 2015",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1177/0278364917710318",
+     "id_type": "doi",
+     "title": "Learning hand-eye coordination for robotic grasping with deep learning and large-scale data collection",
+     "authors": [
+      "Levine",
+      "Pastor",
+      "Krizhevsky",
+      "Ibarz",
+      "Quillen"
+     ],
+     "year": 2017,
+     "date": "2017-06-12",
+     "type": "journal-article",
+     "venue": "The International Journal of Robotics Research",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1145/3065386",
+     "id_type": "doi",
+     "title": "ImageNet classification with deep convolutional neural networks",
+     "authors": [
+      "Krizhevsky",
+      "Sutskever",
+      "Hinton"
+     ],
+     "year": 2017,
+     "date": "2017-05-24",
+     "type": "journal-article",
+     "venue": "Communications of the ACM",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.62791/20227",
+     "id_type": "doi",
+     "title": "Analysis of convolutional neural networks for underwater acoustic signal classification",
+     "authors": [
+      "Amorim"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-030-14524-8_10",
+     "id_type": "doi",
+     "title": "Memristive Deep Convolutional Neural Networks",
+     "authors": [
+      "Krestinskaya",
+      "James"
+     ],
+     "year": 2019,
+     "date": "2019-04-09",
+     "type": "book-chapter",
+     "venue": "Modeling and Optimization in Science and Technologies",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-030-14524-8"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1109/wacv.2016.7477700",
+     "id_type": "doi",
+     "title": "Fine-grained classification via mixture of deep convolutional neural networks",
+     "authors": [
+      "Ge",
+      "Bewley",
+      "McCool",
+      "Corke",
+      "Upcroft",
+      "Sanderson"
+     ],
+     "year": 2016,
+     "date": "2016-03",
+     "type": "proceedings-article",
+     "venue": "2016 IEEE Winter Conference on Applications of Computer Vision (WACV)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.asoc.2024.111491",
+     "id_type": "doi",
+     "title": "Deep convolutional neural networks with genetic algorithm-based synthetic minority over-sampling technique for improved imbalanced data classification",
+     "authors": [
+      "Alex",
+      "Jesu Vedha Nayahi",
+      "Kaddoura"
+     ],
+     "year": 2024,
+     "date": "2024-05",
+     "type": "journal-article",
+     "venue": "Applied Soft Computing",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-642-24797-2_7",
+     "id_type": "doi",
+     "title": "Connectionist Temporal Classification",
+     "authors": [
+      "Graves"
+     ],
+     "year": 2012,
+     "date": "2012",
+     "type": "book-chapter",
+     "venue": "Studies in Computational Intelligence",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-642-24797-2"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-642-21735-7_6",
+     "id_type": "doi",
+     "title": "Transforming Auto-Encoders",
+     "authors": [
+      "Hinton",
+      "Krizhevsky",
+      "Wang"
+     ],
+     "year": 2011,
+     "date": "2011",
+     "type": "book-chapter",
+     "venue": "Lecture Notes in Computer Science",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-642-21735-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.14293/apmc13-2025-0250",
+     "id_type": "doi",
+     "title": "Deep Convolutional Neural Network Based Image Denoising in STEM",
+     "authors": [
+      "Williams",
+      "Robinson",
+      "Wells",
+      "Tsakalidis",
+      "Shen",
+      "Browning"
+     ],
+     "year": 2025,
+     "date": "2025",
+     "type": "proceedings-article",
+     "venue": "Deep Convolutional Neural Network Based Image Denoising in STEM",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.70675/8b25382cz4138z4683z83d8zf890f7781a2b",
+     "id_type": "doi",
+     "title": "Conceptions of DNA sequences using deep neural networks",
+     "authors": [
+      "Westbrook"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.neunet.2024.106826",
+     "id_type": "doi",
+     "title": "Exactly conservative physics-informed neural networks and deep operator networks for dynamical systems",
+     "authors": [
+      "Cardoso-Bihlo",
+      "Bihlo"
+     ],
+     "year": 2025,
+     "date": "2025-01",
+     "type": "journal-article",
+     "venue": "Neural Networks",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1145/3065386",
+     "id_type": "doi",
+     "title": "ImageNet classification with deep convolutional neural networks",
+     "authors": [
+      "Krizhevsky",
+      "Sutskever",
+      "Hinton"
+     ],
+     "year": 2017,
+     "date": "2017-05-24",
+     "type": "journal-article",
+     "venue": "Communications of the ACM",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-642-21735-7_6",
+     "id_type": "doi",
+     "title": "Transforming Auto-Encoders",
+     "authors": [
+      "Hinton",
+      "Krizhevsky",
+      "Wang"
+     ],
+     "year": 2011,
+     "date": "2011",
+     "type": "book-chapter",
+     "venue": "Lecture Notes in Computer Science",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-642-21735-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1109/icra.2015.7139256",
+     "id_type": "doi",
+     "title": "Pedestrian detection with a Large-Field-Of-View deep network",
+     "authors": [
+      "Angelova",
+      "Krizhevsky",
+      "Vanhoucke"
+     ],
+     "year": 2015,
+     "date": "2015-05",
+     "type": "proceedings-article",
+     "venue": "2015 IEEE International Conference on Robotics and Automation (ICRA)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.5244/c.29.32",
+     "id_type": "doi",
+     "title": "Real-Time Pedestrian Detection with Deep Network Cascades",
+     "authors": [
+      "Angelova",
+      "Krizhevsky",
+      "Vanhoucke",
+      "Ogale",
+      "Ferguson"
+     ],
+     "year": 2015,
+     "date": "2015",
+     "type": "proceedings-article",
+     "venue": "Procedings of the British Machine Vision Conference 2015",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1177/0278364917710318",
+     "id_type": "doi",
+     "title": "Learning hand-eye coordination for robotic grasping with deep learning and large-scale data collection",
+     "authors": [
+      "Levine",
+      "Pastor",
+      "Krizhevsky",
+      "Ibarz",
+      "Quillen"
+     ],
+     "year": 2017,
+     "date": "2017-06-12",
+     "type": "journal-article",
+     "venue": "The International Journal of Robotics Research",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ]
+  ],
+  "rewrite_queries": [
+   {
+    "title": "ImageNet classification with deep convolutional neural networks",
+    "first_author": "Krizhevsky",
+    "year": 2012,
+    "venue": null,
+    "free_text": null
+   },
+   {
+    "title": "ImageNet classification with deep convolutional neural networks",
+    "first_author": "Alex Krizhevsky",
+    "year": 2012,
+    "venue": null,
+    "free_text": null
+   },
+   {
+    "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+    "first_author": "Krizhevsky",
+    "year": null,
+    "venue": null,
+    "free_text": null
+   }
+  ]
+ },
+ "c19-einstein-translated": {
+  "source_log": "c19-einstein-translated-061819644261.jsonl",
+  "input": "Einstein 1905 On the electrodynamics of moving bodies",
+  "parsed": {
+   "raw": "Einstein 1905 On the electrodynamics of moving bodies",
+   "parsed_by": "model",
+   "topic": null,
+   "title": "On the electrodynamics of moving bodies",
+   "first_author": "Einstein",
+   "authors": [
+    "Einstein"
+   ],
+   "venue": null,
+   "year": 1905,
+   "corrections": [],
+   "uncertain": [],
+   "problems": []
+  },
+  "crossref_results": [
+   [
+    {
+     "source": "crossref",
+     "id": "10.1016/b978-0-08-006995-1.50014-4",
+     "id_type": "doi",
+     "title": "On the Electrodynamics of Moving Bodies",
+     "authors": [
+      "EINSTEIN"
+     ],
+     "year": 1970,
+     "date": "1970",
+     "type": "book-chapter",
+     "venue": "Special Theory of Relativity",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053221004",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053231314",
+     "id_type": "doi",
+     "title": "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053220607",
+     "id_type": "doi",
+     "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053220806",
+     "id_type": "doi",
+     "title": "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/3-7643-7436-5_7",
+     "id_type": "doi",
+     "title": "On Boltzmann’s Principle and Some Immediate Consequences Thereof",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005",
+     "type": "book-chapter",
+     "venue": "Einstein, 1905–2005",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/3-7643-7436-5"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.2307/2917387",
+     "id_type": "doi",
+     "title": "Italian Literature.",
+     "authors": [
+      "Hamilton",
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-02",
+     "type": "journal-article",
+     "venue": "Modern Language Notes",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s113",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper [AdP 17, 891 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s114",
+     "id_type": "doi",
+     "title": "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig? [AdP 18, 639 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s111",
+     "id_type": "doi",
+     "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt [AdP 17, 132 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053221004",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-663-19510-8_3",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1923,
+     "date": "1923",
+     "type": "book-chapter",
+     "venue": "Das Relativitätsprinzip",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-663-19510-8"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s113",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper [AdP 17, 891 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-663-16170-7_3",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1922,
+     "date": "1922",
+     "type": "book-chapter",
+     "venue": "Das Relativitätsprinzip",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-663-16170-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-663-14880-7_12",
+     "id_type": "doi",
+     "title": "Das Verhalten bewegter Stäbe und Uhren",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1956,
+     "date": "1956",
+     "type": "book-chapter",
+     "venue": "Über die spezielle und die allgemeine Relativitätstheorie",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-663-14880-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19083321115",
+     "id_type": "doi",
+     "title": "Berichtigung zur Abhandlung: „Über die elektromagnetischen Grundgleichungen für bewegte Körper”︁",
+     "authors": [
+      "Einstein",
+      "Laub"
+     ],
+     "year": 1908,
+     "date": "1908-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s128",
+     "id_type": "doi",
+     "title": "Berichtigung zur Abhandlung: „Über die elektromagnetischen Grundgleichungen für bewegte Körper”︁ [AdP 27, 232 (1908)]",
+     "authors": [
+      "Einstein",
+      "Laub"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/3527608958.ch6",
+     "id_type": "doi",
+     "title": "Eine neue formale Deutung der Maxwellschen Feldgleichungen der Elektrodynamik",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-12-16",
+     "type": "other",
+     "venue": "Albert Einstein: Akademie‐Vorträge",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1002/3527608958"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053231314",
+     "id_type": "doi",
+     "title": "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053220607",
+     "id_type": "doi",
+     "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053221004",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-663-19510-8_3",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1923,
+     "date": "1923",
+     "type": "book-chapter",
+     "venue": "Das Relativitätsprinzip",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-663-19510-8"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s113",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper [AdP 17, 891 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-663-16170-7_3",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1922,
+     "date": "1922",
+     "type": "book-chapter",
+     "venue": "Das Relativitätsprinzip",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-663-16170-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-663-14880-7_12",
+     "id_type": "doi",
+     "title": "Das Verhalten bewegter Stäbe und Uhren",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1956,
+     "date": "1956",
+     "type": "book-chapter",
+     "venue": "Über die spezielle und die allgemeine Relativitätstheorie",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-663-14880-7"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053210303",
+     "id_type": "doi",
+     "title": "Versuche zur Ermittelung des Luftwiderstandes, dessen Abhängigkeit von der Geschwindigkeit und der Gestalt der Körper",
+     "authors": [
+      "Frank"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/3-7643-7436-5_7",
+     "id_type": "doi",
+     "title": "On Boltzmann’s Principle and Some Immediate Consequences Thereof",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005",
+     "type": "book-chapter",
+     "venue": "Einstein, 1905–2005",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/3-7643-7436-5"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/bf01487344",
+     "id_type": "doi",
+     "title": "Zur Abwehr",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1921,
+     "date": "1921-04",
+     "type": "journal-article",
+     "venue": "Die Naturwissenschaften",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.5962/bhl.title.50782",
+     "id_type": "doi",
+     "title": "Beiträge zur Meereskunde /",
+     "authors": [
+      "Schück"
+     ],
+     "year": 1905,
+     "date": "1905",
+     "type": "monograph",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19083321115",
+     "id_type": "doi",
+     "title": "Berichtigung zur Abhandlung: „Über die elektromagnetischen Grundgleichungen für bewegte Körper”︁",
+     "authors": [
+      "Einstein",
+      "Laub"
+     ],
+     "year": 1908,
+     "date": "1908-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1016/b978-0-08-006995-1.50014-4",
+     "id_type": "doi",
+     "title": "On the Electrodynamics of Moving Bodies",
+     "authors": [
+      "EINSTEIN"
+     ],
+     "year": 1970,
+     "date": "1970",
+     "type": "book-chapter",
+     "venue": "Special Theory of Relativity",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053221004",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053231314",
+     "id_type": "doi",
+     "title": "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig?",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053220607",
+     "id_type": "doi",
+     "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.19053220806",
+     "id_type": "doi",
+     "title": "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-01",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/3-7643-7436-5_7",
+     "id_type": "doi",
+     "title": "On Boltzmann’s Principle and Some Immediate Consequences Thereof",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005",
+     "type": "book-chapter",
+     "venue": "Einstein, 1905–2005",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/3-7643-7436-5"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.2307/2917387",
+     "id_type": "doi",
+     "title": "Italian Literature.",
+     "authors": [
+      "Hamilton",
+      "Einstein"
+     ],
+     "year": 1905,
+     "date": "1905-02",
+     "type": "journal-article",
+     "venue": "Modern Language Notes",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s113",
+     "id_type": "doi",
+     "title": "Zur Elektrodynamik bewegter Körper [AdP 17, 891 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s114",
+     "id_type": "doi",
+     "title": "Ist die Trägheit eines Körpers von seinem Energieinhalt abhängig? [AdP 18, 639 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1002/andp.2005517s111",
+     "id_type": "doi",
+     "title": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt [AdP 17, 132 (1905)]",
+     "authors": [
+      "Einstein"
+     ],
+     "year": 2005,
+     "date": "2005-02-11",
+     "type": "journal-article",
+     "venue": "Annalen der Physik",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ]
+  ],
+  "rewrite_queries": [
+   {
+    "title": "Zur Elektrodynamik bewegter Körper",
+    "first_author": "Einstein",
+    "year": 1905,
+    "venue": null,
+    "free_text": null
+   },
+   {
+    "title": "Zur Elektrodynamik bewegter Körper",
+    "first_author": "Albert Einstein",
+    "year": 1905,
+    "venue": null,
+    "free_text": null
+   },
+   {
+    "title": null,
+    "first_author": "Einstein",
+    "year": 1905,
+    "venue": null,
+    "free_text": "electrodynamics of moving bodies"
+   }
+  ]
+ },
+ "c24-higgs-atlas": {
+  "source_log": "c24-higgs-atlas-061925582541.jsonl",
+  "input": "ATLAS Collaboration, Observation of a new particle in the search for the Standard Model Higgs boson, Phys. Lett. B 716 (2012)",
+  "parsed": {
+   "raw": "ATLAS Collaboration, Observation of a new particle in the search for the Standard Model Higgs boson, Phys. Lett. B 716 (2012)",
+   "parsed_by": "model",
+   "topic": null,
+   "title": "Observation of a new particle in the search for the Standard Model Higgs boson",
+   "first_author": "ATLAS Collaboration",
+   "authors": [
+    "ATLAS Collaboration"
+   ],
+   "venue": "Phys. Lett. B",
+   "year": 2012,
+   "corrections": [],
+   "uncertain": [],
+   "problems": []
+  },
+  "crossref_results": [
+   [
+    {
+     "source": "crossref",
+     "id": "10.1063/1.3700667",
+     "id_type": "doi",
+     "title": "Standard model Higgs boson searches in ATLAS",
+     "authors": [
+      "Vossebeld",
+      "ATLAS Collaboration"
+     ],
+     "year": 2012,
+     "date": "2012",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1063/1.4826712",
+     "id_type": "doi",
+     "title": "Search for the standard model Higgs boson in the H → WW(",
+     "authors": [
+      "Chelstowska",
+      "ATLAS Collaboration"
+     ],
+     "year": 2013,
+     "date": "2013",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1063/1.4826710",
+     "id_type": "doi",
+     "title": "Search for a low mass standard model Higgs Boson with the ATLAS detector at the LHC",
+     "authors": [
+      "Laforge",
+      "ATLAS Collaboration"
+     ],
+     "year": 2013,
+     "date": "2013",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1063/1.4826769",
+     "id_type": "doi",
+     "title": "Search for the standard model Higgs boson through the H → ZZ decay channels with the ATLAS detector",
+     "authors": [
+      "Meyer",
+      "ATLAS Collaboration"
+     ],
+     "year": 2013,
+     "date": "2013",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1088/1742-6596/389/1/012001",
+     "id_type": "doi",
+     "title": "Standard Model Higgs boson searches in pp collisions at = 7 TeV with the ATLAS detector",
+     "authors": [
+      "Tafirout",
+      "the ATLAS Collaboration"
+     ],
+     "year": 2012,
+     "date": "2012-11-09",
+     "type": "journal-article",
+     "venue": "Journal of Physics: Conference Series",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1088/1742-6596/452/1/012057",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs boson in association with top quarks and decaying to<i>bb̄</i>at = 7 TeV using the ATLAS detector",
+     "authors": [
+      "Nackenhorst",
+      "the ATLAS Collaboration"
+     ],
+     "year": 2013,
+     "date": "2013-07-30",
+     "type": "journal-article",
+     "venue": "Journal of Physics: Conference Series",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814329682_0010",
+     "id_type": "doi",
+     "title": "ATLAS DISCOVERY POTENTIAL OF THE STANDARD MODEL HIGGS BOSON",
+     "authors": [
+      "Weiser",
+      "on behalf of the ATLAS collaboration"
+     ],
+     "year": 2010,
+     "date": "2010-10",
+     "type": "proceedings-article",
+     "venue": "Particle Physics at the Year of Astronomy",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814623995_0021",
+     "id_type": "doi",
+     "title": "SEARCH FOR THE STANDARD MODEL HIGGS BOSON WITH THE ATLAS DETECTOR",
+     "authors": [
+      "ORESTANO",
+      "on behalf of the ATLAS Collaboration"
+     ],
+     "year": 2015,
+     "date": "2015-01-29",
+     "type": "proceedings-article",
+     "venue": "The Thirteenth Marcel Grossmann Meeting",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1063/1.3327594",
+     "id_type": "doi",
+     "title": "Associated Standard Model Higgs boson search with ATLAS",
+     "authors": [
+      "Bernius",
+      "ATLAS collaboration",
+      "Alverson",
+      "Nath",
+      "Nelson"
+     ],
+     "year": 2010,
+     "date": "2010",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/s12043-012-0360-z",
+     "id_type": "doi",
+     "title": "Standard Model Higgs boson searches with the ATLAS detector at the Large Hadron Collider",
+     "authors": [
+      "On behalf of the atlas collaboration",
+      "Nisati"
+     ],
+     "year": 2012,
+     "date": "2012-09-22",
+     "type": "journal-article",
+     "venue": "Pramana",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.70675/c28791cczf8e4z4253z8ecez91411a310ea9",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs boson with the ATLAS experiment at the LHC leading to the observation of a new particle compatible with the Higgs boson",
+     "authors": [
+      "Mountricha"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1017/9781316691434.016",
+     "id_type": "doi",
+     "title": "Observation of the Higgs Boson at the CERN LHC; is it the Higgs Boson?",
+     "authors": [],
+     "year": null,
+     "date": null,
+     "type": "book-chapter",
+     "venue": "Modern Elementary Particle Physics",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1017/9781316691434"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.3938/phit.21.042",
+     "id_type": "doi",
+     "title": "The Standard Model of Particle Physics and the Higgs Boson",
+     "authors": [
+      "LEE"
+     ],
+     "year": 2012,
+     "date": "2012-11-30",
+     "type": "journal-article",
+     "venue": "Physics and High Technology",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1142/9789812778192_0015",
+     "id_type": "doi",
+     "title": "OBSERVATION OF AN EXCESS IN THE ALEPH SEARCH FOR THE STANDARD MODEL HIGGS BOSON",
+     "authors": [
+      "BADAUD"
+     ],
+     "year": 2002,
+     "date": "2002-03",
+     "type": "proceedings-article",
+     "venue": "Supersymmetry and Unification of Fundamental Interactions",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1143/ptps.193.272",
+     "id_type": "doi",
+     "title": "Search for the Higgs Boson and beyond Standard Model Phenomena in CMS",
+     "authors": [
+      "Schott"
+     ],
+     "year": 2012,
+     "date": "2012",
+     "type": "journal-article",
+     "venue": "Progress of Theoretical Physics Supplement",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.18130/v3q228",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs Boson in Leptons plus Jets Final States",
+     "authors": [
+      "Nguyen"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-88-7642-482-3_9",
+     "id_type": "doi",
+     "title": "Results of the CMS searches for a standard model Higgs boson",
+     "authors": [
+      "Petrucciani"
+     ],
+     "year": 2013,
+     "date": "2013",
+     "type": "book-chapter",
+     "venue": "The Search for the Higgs Boson at CMS",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-88-7642-482-3"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevlett.105.011302",
+     "id_type": "doi",
+     "title": "New Model of Inflation with Nonminimal Derivative Coupling of Standard Model Higgs Boson to Gravity",
+     "authors": [
+      "Germani",
+      "Kehagias"
+     ],
+     "year": 2010,
+     "date": "2010-07-02",
+     "type": "journal-article",
+     "venue": "Physical Review Letters",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.2172/1249485",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs Boson Produced in Association with Top Quarks",
+     "authors": [
+      "Wilson"
+     ],
+     "year": 2011,
+     "date": "2011-01-01",
+     "type": "report",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1063/1.4763484",
+     "id_type": "doi",
+     "title": "Results on the search for the standard model Higgs boson at CMS",
+     "authors": [
+      "Fabozzi",
+      "CMS Collaboration"
+     ],
+     "year": 2012,
+     "date": "2012",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.70675/c28791cczf8e4z4253z8ecez91411a310ea9",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs boson with the ATLAS experiment at the LHC leading to the observation of a new particle compatible with the Higgs boson",
+     "authors": [
+      "Mountricha"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1017/9781316691434.016",
+     "id_type": "doi",
+     "title": "Observation of the Higgs Boson at the CERN LHC; is it the Higgs Boson?",
+     "authors": [],
+     "year": null,
+     "date": null,
+     "type": "book-chapter",
+     "venue": "Modern Elementary Particle Physics",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1017/9781316691434"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1142/9789812778192_0015",
+     "id_type": "doi",
+     "title": "OBSERVATION OF AN EXCESS IN THE ALEPH SEARCH FOR THE STANDARD MODEL HIGGS BOSON",
+     "authors": [
+      "BADAUD"
+     ],
+     "year": 2002,
+     "date": "2002-03",
+     "type": "proceedings-article",
+     "venue": "Supersymmetry and Unification of Fundamental Interactions",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.18130/v3q228",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs Boson in Leptons plus Jets Final States",
+     "authors": [
+      "Nguyen"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-88-7642-482-3_9",
+     "id_type": "doi",
+     "title": "Results of the CMS searches for a standard model Higgs boson",
+     "authors": [
+      "Petrucciani"
+     ],
+     "year": 2013,
+     "date": "2013",
+     "type": "book-chapter",
+     "venue": "The Search for the Higgs Boson at CMS",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-88-7642-482-3"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.2172/1249485",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs Boson Produced in Association with Top Quarks",
+     "authors": [
+      "Wilson"
+     ],
+     "year": 2011,
+     "date": "2011-01-01",
+     "type": "report",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1063/1.4763484",
+     "id_type": "doi",
+     "title": "Results on the search for the standard model Higgs boson at CMS",
+     "authors": [
+      "Fabozzi",
+      "CMS Collaboration"
+     ],
+     "year": 2012,
+     "date": "2012",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.22215/etd/2013-09971",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs boson in the vector boson fusion-mediated diphoton decay channel using multivariate analysis techniques",
+     "authors": [
+      "Di Valentino"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.3938/phit.21.042",
+     "id_type": "doi",
+     "title": "The Standard Model of Particle Physics and the Higgs Boson",
+     "authors": [
+      "LEE"
+     ],
+     "year": 2012,
+     "date": "2012-11-30",
+     "type": "journal-article",
+     "venue": "Physics and High Technology",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.18130/v3tg0k",
+     "id_type": "doi",
+     "title": "First Search for the Standard Model Higgs Boson Using the Semileptonic Decay Channel: H-WW----",
+     "authors": [
+      "Zelitch"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.70675/c28791cczf8e4z4253z8ecez91411a310ea9",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs boson with the ATLAS experiment at the LHC leading to the observation of a new particle compatible with the Higgs boson",
+     "authors": [
+      "Mountricha"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1017/9781316691434.016",
+     "id_type": "doi",
+     "title": "Observation of the Higgs Boson at the CERN LHC; is it the Higgs Boson?",
+     "authors": [],
+     "year": null,
+     "date": null,
+     "type": "book-chapter",
+     "venue": "Modern Elementary Particle Physics",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1017/9781316691434"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.70675/607e0a0ez29f7z4f32z98a3z371b0fabbb75",
+     "id_type": "doi",
+     "title": "Studies of the Higgs boson properties and search for new physics beyond the standard model in the top sector with the ATLAS detector",
+     "authors": [
+      "Tarna"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/s0370-2693(03)00614-2",
+     "id_type": "doi",
+     "title": "Search for the Standard Model Higgs boson at LEP",
+     "authors": [],
+     "year": 2003,
+     "date": "2003-07",
+     "type": "journal-article",
+     "venue": "Physics Letters B",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.70675/b7748637z21b8z4a9ez83aazd84db6991cdb",
+     "id_type": "doi",
+     "title": "Studies of the Higgs boson properties and search for new physics beyond the standard model in multilepton final states with the Atlas detector at LHC",
+     "authors": [
+      "Li"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814329682_0010",
+     "id_type": "doi",
+     "title": "ATLAS DISCOVERY POTENTIAL OF THE STANDARD MODEL HIGGS BOSON",
+     "authors": [
+      "Weiser",
+      "on behalf of the ATLAS collaboration"
+     ],
+     "year": 2010,
+     "date": "2010-10",
+     "type": "proceedings-article",
+     "venue": "Particle Physics at the Year of Astronomy",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1063/1.3700667",
+     "id_type": "doi",
+     "title": "Standard model Higgs boson searches in ATLAS",
+     "authors": [
+      "Vossebeld",
+      "ATLAS Collaboration"
+     ],
+     "year": 2012,
+     "date": "2012",
+     "type": "proceedings-article",
+     "venue": "AIP Conference Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.70675/fdc0d0ffz9731z4eadza489z8fef02b6c0d3",
+     "id_type": "doi",
+     "title": "Search for new physics with one Higgs boson in the bbγγ channel with the ATLAS detector",
+     "authors": [
+      "Fernoux"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.70675/b921f316z7f67z4f01z8c82z59e6bb0bd8fb",
+     "id_type": "doi",
+     "title": "Observation of the Higgs particle in gamma+gamma events and search for the Higgs particle in Z+gamma events at ATLAS",
+     "authors": [
+      "Liu"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.22323/1.330.0013",
+     "id_type": "doi",
+     "title": "The Higgs boson at the LHC: standard model Higgs properties and beyond standard model searches",
+     "authors": [
+      "Magnan",
+      "ATLAS and CMS Collaborations"
+     ],
+     "year": 2018,
+     "date": "2018-07-31",
+     "type": "proceedings-article",
+     "venue": "Proceedings of An Alpine LHC Physics Summit — PoS(ALPS2018)",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ]
+  ],
+  "rewrite_queries": [
+   {
+    "title": "Observation of a new particle in the search for the Standard Model Higgs boson",
+    "first_author": null,
+    "year": 2012,
+    "venue": "Phys. Lett. B",
+    "free_text": null
+   },
+   {
+    "title": "Observation of a new particle in the search for the Standard Model Higgs boson",
+    "first_author": null,
+    "year": 2012,
+    "venue": null,
+    "free_text": null
+   },
+   {
+    "title": "Observation of a new particle in the search for the Standard Model Higgs boson",
+    "first_author": null,
+    "year": null,
+    "venue": null,
+    "free_text": "ATLAS Higgs 2012 Physics Letters B"
+   }
+  ]
+ },
+ "c26-ligo": {
+  "source_log": "c26-ligo-062021561468.jsonl",
+  "input": "Abbott et al 2016 observation of gravitational waves binary black hole merger",
+  "parsed": {
+   "raw": "Abbott et al 2016 observation of gravitational waves binary black hole merger",
+   "parsed_by": "model",
+   "topic": "observation of gravitational waves binary black hole merger",
+   "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+   "first_author": "Abbott",
+   "authors": [
+    "Abbott"
+   ],
+   "venue": null,
+   "year": 2016,
+   "corrections": [
+    "observation -> Observation",
+    "gravitational waves binary black hole merger -> Gravitational Waves from a Binary Black Hole Merger"
+   ],
+   "uncertain": [],
+   "problems": []
+  },
+  "crossref_results": [
+   [
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814699662_0011",
+     "id_type": "doi",
+     "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+     "authors": [
+      "Abbott"
+     ],
+     "year": 2017,
+     "date": "2017-02-05",
+     "type": "book-chapter",
+     "venue": "Centennial of General Relativity",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1142/9690"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/6n3x-9fz3",
+     "id_type": "doi",
+     "title": "Erratum: Tests of general relativity with binary black holes from the second LIGO-Virgo gravitational-wave transient catalog [Phys. Rev. D\n                    <b>103</b>\n                    , 122002 (2021)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific and Virgo Collaborations"
+     ],
+     "year": 2025,
+     "date": "2025-08-29",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.108.069901",
+     "id_type": "doi",
+     "title": "Erratum: All-sky search in early O3 LIGO data for continuous gravitational-wave signals from unknown neutron stars in binary systems [Phys. Rev. D \n<b>103</b>\n, 064017 (2021)]",
+     "authors": [
+      "Abbott"
+     ],
+     "year": 2023,
+     "date": "2023-09-12",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevlett.121.129901",
+     "id_type": "doi",
+     "title": "Erratum: GW170104: Observation of a 50-Solar-Mass Binary Black Hole Coalescence at Redshift 0.2 [Phys. Rev. Lett.\n                    <b>118</b>\n                    , 221101 (2017)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific and Virgo Collaboration  <a href=\"#n1\">1, </a><a href=\"#n2\">2, </a><a href=\"#n3\">3</a>"
+     ],
+     "year": 2018,
+     "date": "2018-09-18",
+     "type": "journal-article",
+     "venue": "Physical Review Letters",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1086/172884",
+     "id_type": "doi",
+     "title": "On the mass of the compact object in the black hole binary A0620-00",
+     "authors": [
+      "Haswell",
+      "Robinson",
+      "Horne",
+      "Stiening",
+      "Abbott"
+     ],
+     "year": 1993,
+     "date": "1993-07",
+     "type": "journal-article",
+     "venue": "The Astrophysical Journal",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevx.8.039903",
+     "id_type": "doi",
+     "title": "Erratum: Binary Black Hole Mergers in the First Advanced LIGO Observing Run [Phys. Rev. X \n<b>6</b>\n, 041015 (2016)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific and Virgo Collaborations  <a href=\"#n1\">1, </a><a href=\"#n2\">2, </a><a href=\"#n3\">3</a>"
+     ],
+     "year": 2018,
+     "date": "2018-09-18",
+     "type": "journal-article",
+     "venue": "Physical Review X",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.97.129903",
+     "id_type": "doi",
+     "title": "Erratum: First narrow-band search for continuous gravitational waves from known pulsars in advanced detector data [Phys. Rev. D \n<b>96</b>\n, 122006 (2017)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific Collaboration and Virgo Collaboration"
+     ],
+     "year": 2018,
+     "date": "2018-06-14",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1038/381264b0",
+     "id_type": "doi",
+     "title": "Ministry merger prompts fears in Italy",
+     "authors": [
+      "Abbott"
+     ],
+     "year": 1996,
+     "date": "1996-05-23",
+     "type": "journal-article",
+     "venue": "Nature",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.2139/ssrn.4188255",
+     "id_type": "doi",
+     "title": "Do Critical Audit Matters Provide Decision-Relevant Information to Investors? Evidence from Merger and Acquisition Announcements",
+     "authors": [
+      "Abbott",
+      "Buslepp"
+     ],
+     "year": 2022,
+     "date": "2022",
+     "type": "journal-article",
+     "venue": "SSRN Electronic Journal",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.104.129901",
+     "id_type": "doi",
+     "title": "Erratum: Search for gravitational waves from Scorpius X-1 in the first Advanced LIGO observing run with a hidden Markov model [Phys. Rev. D \n<b>95</b>\n, 122003 (2017)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific Collaboration and Virgo Collaboration"
+     ],
+     "year": 2021,
+     "date": "2021-12-13",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814699662_0011",
+     "id_type": "doi",
+     "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+     "authors": [
+      "Abbott"
+     ],
+     "year": 2017,
+     "date": "2017-02-05",
+     "type": "book-chapter",
+     "venue": "Centennial of General Relativity",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1142/9690"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/6n3x-9fz3",
+     "id_type": "doi",
+     "title": "Erratum: Tests of general relativity with binary black holes from the second LIGO-Virgo gravitational-wave transient catalog [Phys. Rev. D\n                    <b>103</b>\n                    , 122002 (2021)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific and Virgo Collaborations"
+     ],
+     "year": 2025,
+     "date": "2025-08-29",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.108.069901",
+     "id_type": "doi",
+     "title": "Erratum: All-sky search in early O3 LIGO data for continuous gravitational-wave signals from unknown neutron stars in binary systems [Phys. Rev. D \n<b>103</b>\n, 064017 (2021)]",
+     "authors": [
+      "Abbott"
+     ],
+     "year": 2023,
+     "date": "2023-09-12",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevlett.121.129901",
+     "id_type": "doi",
+     "title": "Erratum: GW170104: Observation of a 50-Solar-Mass Binary Black Hole Coalescence at Redshift 0.2 [Phys. Rev. Lett.\n                    <b>118</b>\n                    , 221101 (2017)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific and Virgo Collaboration  <a href=\"#n1\">1, </a><a href=\"#n2\">2, </a><a href=\"#n3\">3</a>"
+     ],
+     "year": 2018,
+     "date": "2018-09-18",
+     "type": "journal-article",
+     "venue": "Physical Review Letters",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1086/172884",
+     "id_type": "doi",
+     "title": "On the mass of the compact object in the black hole binary A0620-00",
+     "authors": [
+      "Haswell",
+      "Robinson",
+      "Horne",
+      "Stiening",
+      "Abbott"
+     ],
+     "year": 1993,
+     "date": "1993-07",
+     "type": "journal-article",
+     "venue": "The Astrophysical Journal",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevx.8.039903",
+     "id_type": "doi",
+     "title": "Erratum: Binary Black Hole Mergers in the First Advanced LIGO Observing Run [Phys. Rev. X \n<b>6</b>\n, 041015 (2016)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific and Virgo Collaborations  <a href=\"#n1\">1, </a><a href=\"#n2\">2, </a><a href=\"#n3\">3</a>"
+     ],
+     "year": 2018,
+     "date": "2018-09-18",
+     "type": "journal-article",
+     "venue": "Physical Review X",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.97.129903",
+     "id_type": "doi",
+     "title": "Erratum: First narrow-band search for continuous gravitational waves from known pulsars in advanced detector data [Phys. Rev. D \n<b>96</b>\n, 122006 (2017)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific Collaboration and Virgo Collaboration"
+     ],
+     "year": 2018,
+     "date": "2018-06-14",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1038/381264b0",
+     "id_type": "doi",
+     "title": "Ministry merger prompts fears in Italy",
+     "authors": [
+      "Abbott"
+     ],
+     "year": 1996,
+     "date": "1996-05-23",
+     "type": "journal-article",
+     "venue": "Nature",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.2139/ssrn.4188255",
+     "id_type": "doi",
+     "title": "Do Critical Audit Matters Provide Decision-Relevant Information to Investors? Evidence from Merger and Acquisition Announcements",
+     "authors": [
+      "Abbott",
+      "Buslepp"
+     ],
+     "year": 2022,
+     "date": "2022",
+     "type": "journal-article",
+     "venue": "SSRN Electronic Journal",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.104.129901",
+     "id_type": "doi",
+     "title": "Erratum: Search for gravitational waves from Scorpius X-1 in the first Advanced LIGO observing run with a hidden Markov model [Phys. Rev. D \n<b>95</b>\n, 122003 (2017)]",
+     "authors": [
+      "Abbott",
+      "LIGO Scientific Collaboration and Virgo Collaboration"
+     ],
+     "year": 2021,
+     "date": "2021-12-13",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.22541/au.161220228.87275329/v1",
+     "id_type": "doi",
+     "title": "Review: \"Reproducing GW150914: the first observation of gravitational waves from a binary black hole merger\"",
+     "authors": [
+      "Hawke"
+     ],
+     "year": 2021,
+     "date": "2021-02-01",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814699662_0011",
+     "id_type": "doi",
+     "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+     "authors": [
+      "Abbott"
+     ],
+     "year": 2017,
+     "date": "2017-02-05",
+     "type": "book-chapter",
+     "venue": "Centennial of General Relativity",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1142/9690"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.26830/symmetry_2018_2_257",
+     "id_type": "doi",
+     "title": "Observation of gravitational waves from a binary black hole merger – dawn of a new astronomy",
+     "authors": [
+      "Willke"
+     ],
+     "year": 2018,
+     "date": "2018",
+     "type": "journal-article",
+     "venue": "Symmetry: Culture and Science",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1109/mcse.2021.3059232",
+     "id_type": "doi",
+     "title": "Reproducing GW150914: The First Observation of Gravitational Waves From a Binary Black Hole Merger",
+     "authors": [
+      "Brown",
+      "Vahi",
+      "Taufer",
+      "Welch",
+      "Deelman"
+     ],
+     "year": 2021,
+     "date": "2021-03-01",
+     "type": "journal-article",
+     "venue": "Computing in Science &amp; Engineering",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.54254/2753-8818/13/20240790",
+     "id_type": "doi",
+     "title": "Exploring black hole-neutron star binary merger by detecting gravitational waves",
+     "authors": [
+      "Zhang"
+     ],
+     "year": 2023,
+     "date": "2023-11-30",
+     "type": "journal-article",
+     "venue": "Theoretical and Natural Science",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1111/j.1740-9713.2016.00896.x",
+     "id_type": "doi",
+     "title": "Gravitational Waves: A Statistical Autopsy of a Black Hole Merger",
+     "authors": [
+      "Meyer",
+      "Christensen"
+     ],
+     "year": 2016,
+     "date": "2016-04-01",
+     "type": "journal-article",
+     "venue": "Significance",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.3390/sym15030637",
+     "id_type": "doi",
+     "title": "Gravitational Waves from the Merger of Two Primordial Black Hole Clusters",
+     "authors": [
+      "Eroshenko",
+      "Stasenko"
+     ],
+     "year": 2023,
+     "date": "2023-03-03",
+     "type": "journal-article",
+     "venue": "Symmetry",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.2139/ssrn.5226929",
+     "id_type": "doi",
+     "title": "Deep Learning Techniques for Enhanced Extraction of Gravitational Waves from Binary Black Hole Mergers",
+     "authors": [
+      "Keta",
+      "Milke"
+     ],
+     "year": 2025,
+     "date": "2025",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.54097/154ck245",
+     "id_type": "doi",
+     "title": "Analysis Of Black Hole Merger from Gravitational Wave Generation and Observation",
+     "authors": [
+      "Xie"
+     ],
+     "year": 2024,
+     "date": "2024-08-20",
+     "type": "journal-article",
+     "venue": "Highlights in Science, Engineering and Technology",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.57.4535",
+     "id_type": "doi",
+     "title": "Measuring gravitational waves from binary black hole coalescences. I. Signal to noise for inspiral, merger, and ringdown",
+     "authors": [
+      "Flanagan",
+      "Hughes"
+     ],
+     "year": 1998,
+     "date": "1998-04-15",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ]
+  ],
+  "rewrite_queries": [
+   {
+    "title": null,
+    "first_author": "Abbott",
+    "year": 2016,
+    "venue": null,
+    "free_text": "Observation of Gravitational Waves from a Binary Black Hole Merger"
+   },
+   {
+    "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+    "first_author": null,
+    "year": 2016,
+    "venue": null,
+    "free_text": null
+   },
+   {
+    "title": null,
+    "first_author": "Abbott",
+    "year": 2016,
+    "venue": null,
+    "free_text": "Observation of Gravitational Waves from a Binary Black Hole Merger"
+   }
+  ]
+ },
+ "c25-higgs-cms-arxiv-id": {
+  "source_log": "c25-higgs-cms-arxiv-id-062018602069.jsonl",
+  "input": "arXiv:1207.7235 CMS new boson 125 GeV",
+  "parsed": {
+   "raw": "arXiv:1207.7235 CMS new boson 125 GeV",
+   "parsed_by": "model",
+   "topic": "CMS new boson 125 GeV",
+   "title": null,
+   "first_author": null,
+   "authors": [],
+   "venue": "arXiv",
+   "year": 2012,
+   "corrections": [],
+   "uncertain": [
+    "title",
+    "first_author",
+    "year"
+   ],
+   "problems": [
+    "year 2012 does not appear in the input; kept but marked uncertain"
+   ]
+  },
+  "crossref_results": [
+   [
+    {
+     "source": "crossref",
+     "id": "10.65527/62rvr-91v96",
+     "id_type": "doi",
+     "title": "arXiv – Veteran und Vorreiter",
+     "authors": [
+      "Tobschall"
+     ],
+     "year": 2012,
+     "date": "2012-09-11",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.65527/fpzrg-kce96",
+      "10.65527/fpzrg-kce96",
+      "10.65527/tib"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.65527/fpzrg-kce96",
+     "id_type": "doi",
+     "title": "arXiv – Veteran und Vorreiter",
+     "authors": [
+      "Tobschall"
+     ],
+     "year": 2012,
+     "date": "2012-09-11",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.65527/62rvr-91v96",
+      "10.65527/62rvr-91v96",
+      "10.65527/tib"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.59350/1jqdp-0tj92",
+     "id_type": "doi",
+     "title": "arXiv &amp;amp; Open Access Text Mining",
+     "authors": [
+      "Herb"
+     ],
+     "year": 2012,
+     "date": "2012-02-25",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.59350/dhhtx-9y459",
+      "10.59350/dhhtx-9y459",
+      "10.59350/wisspub"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.59350/dhhtx-9y459",
+     "id_type": "doi",
+     "title": "arXiv &amp;amp; Open Access Text Mining",
+     "authors": [
+      "Herb"
+     ],
+     "year": 2012,
+     "date": "2012-02-25",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.59350/1jqdp-0tj92",
+      "10.59350/1jqdp-0tj92",
+      "10.59350/wisspub"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.65527/6mvvd-f1p79",
+     "id_type": "doi",
+     "title": "arXiv – Who pays? Auf der Suche nach Nachhaltigkeit",
+     "authors": [
+      "Tobschall"
+     ],
+     "year": 2012,
+     "date": "2012-09-18",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.65527/79y2z-5w765",
+      "10.65527/79y2z-5w765",
+      "10.65527/tib"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.65527/79y2z-5w765",
+     "id_type": "doi",
+     "title": "arXiv – Who pays? Auf der Suche nach Nachhaltigkeit",
+     "authors": [
+      "Tobschall"
+     ],
+     "year": 2012,
+     "date": "2012-09-18",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.65527/6mvvd-f1p79",
+      "10.65527/6mvvd-f1p79",
+      "10.65527/tib"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.65527/z8qmw-bpq81",
+     "id_type": "doi",
+     "title": "arXiv – Die TIB übernimmt zentrale Finanzierung für deutsche Hochschulen",
+     "authors": [
+      "Tobschall"
+     ],
+     "year": 2012,
+     "date": "2012-10-01",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.65527/b0s3z-rk884",
+      "10.65527/b0s3z-rk884",
+      "10.65527/tib"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.59350/8cafm-0q261",
+     "id_type": "doi",
+     "title": "Posting palaeo papers on arXiv",
+     "authors": [
+      "Taylor"
+     ],
+     "year": 2012,
+     "date": "2012-09-28",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.59350/23r6y-crc52",
+      "10.59350/23r6y-crc52"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.59350/23r6y-crc52",
+     "id_type": "doi",
+     "title": "Posting palaeo papers on arXiv",
+     "authors": [
+      "Taylor"
+     ],
+     "year": 2012,
+     "date": "2012-09-28",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.59350/8cafm-0q261",
+      "10.59350/8cafm-0q261"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.65527/b0s3z-rk884",
+     "id_type": "doi",
+     "title": "arXiv – Die TIB übernimmt zentrale Finanzierung für deutsche Hochschulen",
+     "authors": [
+      "Tobschall"
+     ],
+     "year": 2012,
+     "date": "2012-10-01",
+     "type": "posted-content",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": [
+      "10.65527/z8qmw-bpq81",
+      "10.65527/z8qmw-bpq81",
+      "10.65527/tib"
+     ]
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.22323/1.282.0810",
+     "id_type": "doi",
+     "title": "Measurement of fiducial cross sections of the 125 GeV Higgs boson using the CMS detector",
+     "authors": [
+      "Sznajder",
+      "CMS Collaboration"
+     ],
+     "year": 2017,
+     "date": "2017-02-06",
+     "type": "proceedings-article",
+     "venue": "Proceedings of 38th International Conference on High Energy Physics — PoS(ICHEP2016)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814623995_0019",
+     "id_type": "doi",
+     "title": "OBSERVATION OF A NEW BOSON AT A MASS OF 125 GEV WITH THE CMS EXPERIMENT AT THE LHC",
+     "authors": [
+      "MARIOTTI",
+      "ON BEHALF OF THE CMS COLLABORATION"
+     ],
+     "year": 2015,
+     "date": "2015-01-29",
+     "type": "proceedings-article",
+     "venue": "The Thirteenth Marcel Grossmann Meeting",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.nuclphysbps.2018.12.011",
+     "id_type": "doi",
+     "title": "Measurements of the 125 GeV Higgs boson at CMS",
+     "authors": [
+      "Tao"
+     ],
+     "year": 2018,
+     "date": "2018-07",
+     "type": "journal-article",
+     "venue": "Nuclear and Particle Physics Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1038/nphys3005",
+     "id_type": "doi",
+     "title": "Evidence for the direct decay of the 125 GeV Higgs boson to fermions",
+     "authors": [
+      "The CMS Collaboration"
+     ],
+     "year": 2014,
+     "date": "2014-06-22",
+     "type": "journal-article",
+     "venue": "Nature Physics",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1088/1742-6596/447/1/012010",
+     "id_type": "doi",
+     "title": "Measurement of the properties of the 125 GeV Higgs boson with the CMS detector",
+     "authors": [
+      "Varela"
+     ],
+     "year": 2013,
+     "date": "2013-07-24",
+     "type": "journal-article",
+     "venue": "Journal of Physics: Conference Series",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.nuclphysbps.2015.02.043",
+     "id_type": "doi",
+     "title": "Evidence for the 125 GeV Higgs Boson Decaying into Taus at the CMS Experiment",
+     "authors": [
+      "Müller"
+     ],
+     "year": 2015,
+     "date": "2015-03",
+     "type": "journal-article",
+     "venue": "Nuclear and Particle Physics Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/jhep12(2012)058",
+     "id_type": "doi",
+     "title": "Distinguishing various models of the 125 GeV boson in Vector Boson Fusion",
+     "authors": [
+      "Chang",
+      "Cheung",
+      "Tseng",
+      "Yuan"
+     ],
+     "year": 2012,
+     "date": "2012-12",
+     "type": "journal-article",
+     "venue": "Journal of High Energy Physics",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.86.055011",
+     "id_type": "doi",
+     "title": "Technicolor with a 125 GeV Higgs boson",
+     "authors": [
+      "Carone"
+     ],
+     "year": 2012,
+     "date": "2012-09-11",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1103/physrevd.86.031701",
+     "id_type": "doi",
+     "title": "Hidden-sector-assisted 125 GeV Higgs boson",
+     "authors": [
+      "Kyae",
+      "Park"
+     ],
+     "year": 2012,
+     "date": "2012-08-06",
+     "type": "journal-article",
+     "venue": "Physical Review D",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/jhep03(2012)044",
+     "id_type": "doi",
+     "title": "A Higgs boson near 125 GeV with enhanced di-photon signal in the NMSSM",
+     "authors": [
+      "Ellwanger"
+     ],
+     "year": 2012,
+     "date": "2012-03",
+     "type": "journal-article",
+     "venue": "Journal of High Energy Physics",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814623995_0019",
+     "id_type": "doi",
+     "title": "OBSERVATION OF A NEW BOSON AT A MASS OF 125 GEV WITH THE CMS EXPERIMENT AT THE LHC",
+     "authors": [
+      "MARIOTTI",
+      "ON BEHALF OF THE CMS COLLABORATION"
+     ],
+     "year": 2015,
+     "date": "2015-01-29",
+     "type": "proceedings-article",
+     "venue": "The Thirteenth Marcel Grossmann Meeting",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-88-7642-482-3_2",
+     "id_type": "doi",
+     "title": "The CMS experiment at the CERN LHC",
+     "authors": [
+      "Petrucciani"
+     ],
+     "year": 2013,
+     "date": "2013",
+     "type": "book-chapter",
+     "venue": "The Search for the Higgs Boson at CMS",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-88-7642-482-3"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.nuclphysbps.2014.04.022",
+     "id_type": "doi",
+     "title": "Observation of a new boson at the LHC with the CMS Experiment",
+     "authors": [
+      "Ranjan"
+     ],
+     "year": 2014,
+     "date": "2014-06",
+     "type": "journal-article",
+     "venue": "Nuclear Physics B - Proceedings Supplements",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.22323/1.316.0210",
+     "id_type": "doi",
+     "title": "Vector Boson production with heavy flavor quarks from CMS experiment at LHC",
+     "authors": [
+      "Bilin",
+      "CMS Collaboration"
+     ],
+     "year": 2018,
+     "date": "2018-11-04",
+     "type": "proceedings-article",
+     "venue": "Proceedings of XXVI International Workshop on Deep-Inelastic Scattering and Related Subjects — PoS(DIS2018)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.70675/aaaeeac3z4253z4899z8645zcff58a8d155f",
+     "id_type": "doi",
+     "title": "Response of the high granularity calorimeter HGCAL and characterisation of the Higgs boson with the CMS experiment at the LHC",
+     "authors": [
+      "Bonanomi"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.70675/bf5b76bez884cz4477za757zed2abf210873",
+     "id_type": "doi",
+     "title": "Recherche d'un second boson de Higgs de masse mH &lt; 110 GeV dans le canal di-photon au sein de l’expérience CMS au LHC",
+     "authors": [
+      "Camen"
+     ],
+     "year": null,
+     "date": null,
+     "type": "dissertation",
+     "venue": null,
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.2172/2205004",
+     "id_type": "doi",
+     "title": "Boosted Higgs production via vector boson fusion with the CMS experiment",
+     "authors": [
+      "Dickinson"
+     ],
+     "year": 2023,
+     "date": "2023-11-02",
+     "type": "proceedings-article",
+     "venue": "Boosted Higgs production via vector boson fusion with the CMS experiment",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1088/1742-6596/455/1/012024",
+     "id_type": "doi",
+     "title": "Search for the neutral Supersymmetric Higgs boson with the CMS experiment at LHC",
+     "authors": [
+      "Branca",
+      "the CMS Collaboration"
+     ],
+     "year": 2013,
+     "date": "2013-08-06",
+     "type": "journal-article",
+     "venue": "Journal of Physics: Conference Series",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.22323/1.282.0810",
+     "id_type": "doi",
+     "title": "Measurement of fiducial cross sections of the 125 GeV Higgs boson using the CMS detector",
+     "authors": [
+      "Sznajder",
+      "CMS Collaboration"
+     ],
+     "year": 2017,
+     "date": "2017-02-06",
+     "type": "proceedings-article",
+     "venue": "Proceedings of 38th International Conference on High Energy Physics — PoS(ICHEP2016)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-3-030-90206-3_3",
+     "id_type": "doi",
+     "title": "The CMS Experiment at the LHC",
+     "authors": [
+      "Martin Perez"
+     ],
+     "year": 2022,
+     "date": "2022",
+     "type": "book-chapter",
+     "venue": "Springer Theses",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-3-030-90206-3"
+     ]
+    }
+   ],
+   [
+    {
+     "source": "crossref",
+     "id": "10.1142/9789814623995_0019",
+     "id_type": "doi",
+     "title": "OBSERVATION OF A NEW BOSON AT A MASS OF 125 GEV WITH THE CMS EXPERIMENT AT THE LHC",
+     "authors": [
+      "MARIOTTI",
+      "ON BEHALF OF THE CMS COLLABORATION"
+     ],
+     "year": 2015,
+     "date": "2015-01-29",
+     "type": "proceedings-article",
+     "venue": "The Thirteenth Marcel Grossmann Meeting",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.nuclphysbps.2014.04.022",
+     "id_type": "doi",
+     "title": "Observation of a new boson at the LHC with the CMS Experiment",
+     "authors": [
+      "Ranjan"
+     ],
+     "year": 2014,
+     "date": "2014-06",
+     "type": "journal-article",
+     "venue": "Nuclear Physics B - Proceedings Supplements",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.nuclphysbps.2015.02.043",
+     "id_type": "doi",
+     "title": "Evidence for the 125 GeV Higgs Boson Decaying into Taus at the CMS Experiment",
+     "authors": [
+      "Müller"
+     ],
+     "year": 2015,
+     "date": "2015-03",
+     "type": "journal-article",
+     "venue": "Nuclear and Particle Physics Proceedings",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.physletb.2012.09.018",
+     "id_type": "doi",
+     "title": "A 125 GeV Higgs boson mass and gravitino dark matter in R-invariant direct gauge mediation",
+     "authors": [
+      "Ibe",
+      "Sato"
+     ],
+     "year": 2012,
+     "date": "2012-10",
+     "type": "journal-article",
+     "venue": "Physics Letters B",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1007/978-88-7642-482-3_2",
+     "id_type": "doi",
+     "title": "The CMS experiment at the CERN LHC",
+     "authors": [
+      "Petrucciani"
+     ],
+     "year": 2013,
+     "date": "2013",
+     "type": "book-chapter",
+     "venue": "The Search for the Higgs Boson at CMS",
+     "score": 0.0,
+     "related_dois": [
+      "https://doi.org/10.1007/978-88-7642-482-3"
+     ]
+    },
+    {
+     "source": "crossref",
+     "id": "10.1088/1742-6596/455/1/012024",
+     "id_type": "doi",
+     "title": "Search for the neutral Supersymmetric Higgs boson with the CMS experiment at LHC",
+     "authors": [
+      "Branca",
+      "the CMS Collaboration"
+     ],
+     "year": 2013,
+     "date": "2013-08-06",
+     "type": "journal-article",
+     "venue": "Journal of Physics: Conference Series",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.physletb.2016.05.014",
+     "id_type": "doi",
+     "title": "Dark sector shining through 750 GeV dark Higgs boson at the LHC",
+     "authors": [
+      "Ko",
+      "Nomura"
+     ],
+     "year": 2016,
+     "date": "2016-07",
+     "type": "journal-article",
+     "venue": "Physics Letters B",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.22323/1.282.0810",
+     "id_type": "doi",
+     "title": "Measurement of fiducial cross sections of the 125 GeV Higgs boson using the CMS detector",
+     "authors": [
+      "Sznajder",
+      "CMS Collaboration"
+     ],
+     "year": 2017,
+     "date": "2017-02-06",
+     "type": "proceedings-article",
+     "venue": "Proceedings of 38th International Conference on High Energy Physics — PoS(ICHEP2016)",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.physletb.2012.10.042",
+     "id_type": "doi",
+     "title": "Is the resonance at 125 GeV the Higgs boson?",
+     "authors": [
+      "Giardino",
+      "Kannike",
+      "Raidal",
+      "Strumia"
+     ],
+     "year": 2012,
+     "date": "2012-12",
+     "type": "journal-article",
+     "venue": "Physics Letters B",
+     "score": 0.0,
+     "related_dois": []
+    },
+    {
+     "source": "crossref",
+     "id": "10.1016/j.nuclphysbps.2012.11.003",
+     "id_type": "doi",
+     "title": "Observation of a Higgs-like Boson in CMS at the LHC",
+     "authors": [
+      "Bhat"
+     ],
+     "year": 2013,
+     "date": "2013-01",
+     "type": "journal-article",
+     "venue": "Nuclear Physics B - Proceedings Supplements",
+     "score": 0.0,
+     "related_dois": []
+    }
+   ]
+  ],
+  "rewrite_queries": [
+   {
+    "title": null,
+    "first_author": null,
+    "year": 2012,
+    "venue": null,
+    "free_text": "arXiv 1207.7235 CMS boson 125 GeV"
+   },
+   {
+    "title": "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC",
+    "first_author": null,
+    "year": 2012,
+    "venue": null,
+    "free_text": "CMS 1207.7235"
+   },
+   {
+    "title": "Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC",
+    "first_author": null,
+    "year": 2012,
+    "venue": "Physics Letters B",
+    "free_text": "1207.7235"
+   }
+  ]
+ }
+}

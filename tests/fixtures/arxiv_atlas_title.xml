@@ -1,0 +1,65 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/tDbunOY1T1P9yjRKZr0PzfKiNcU</id>
+  <title>arXiv Query: search_query=all:"observation of a new particle in the search for the standard model higgs boson"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T07:10:34Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22observation+of+a+new+particle+in+the+search+for+the+standard+model+higgs+boson%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>3</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1207.7214v2</id>
+    <title>Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC</title>
+    <updated>2012-08-31T19:29:54Z</updated>
+    <link href="https://arxiv.org/abs/1207.7214v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1207.7214v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>A search for the Standard Model Higgs boson in proton-proton collisions with the ATLAS detector at the LHC is presented. The datasets used correspond to integrated luminosities of approximately 4.8 fb^-1 collected at sqrt(s) = 7 TeV in 2011 and 5.8 fb^-1 at sqrt(s) = 8 TeV in 2012. Individual searches in the channels H-&gt;ZZ^(*)-&gt;llll, H-&gt;gamma gamma and H-&gt;WW-&gt;e nu mu nu in the 8 TeV data are combined with previously published results of searches for H-&gt;ZZ^(*), WW^(*), bbbar and tau^+tau^- in the 7 TeV data and results from improved analyses of the H-&gt;ZZ^(*)-&gt;llll and H-&gt;gamma gamma channels in the 7 TeV data. Clear evidence for the production of a neutral boson with a measured mass of 126.0 +/- 0.4(stat) +/- 0.4(sys) GeV is presented. This observation, which has a significance of 5.9 standard deviations, corresponding to a background fluctuation probability of 1.7x10^-9, is compatible with the production and decay of the Standard Model Higgs boson.</summary>
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-07-31T11:59:59Z</published>
+    <arxiv:comment>24 pages plus author list (38 pages total), 12 figures, 7 tables, revised author list, matches version to appear in Physics Letters B</arxiv:comment>
+    <arxiv:primary_category term="hep-ex"/>
+    <arxiv:journal_ref>Phys.Lett. B716 (2012) 1-29</arxiv:journal_ref>
+    <author>
+      <name> The ATLAS Collaboration</name>
+    </author>
+    <arxiv:doi>10.1016/j.physletb.2012.08.020</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physletb.2012.08.020" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1301.4254v3</id>
+    <title>Why is the top quark much heavier than other fermions?</title>
+    <updated>2013-04-08T13:51:03Z</updated>
+    <link href="https://arxiv.org/abs/1301.4254v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1301.4254v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent ATLAS and CMS experiments show the first observations of a new particle in the search for the Standard Model Higgs boson at the LHC. We revisit the theoretical inconsistency of the fundamental high-energy cutoff with the parity-violating gauge symmetry of local quantum field theory for the standard model. This inconsistency suggests high-dimensional operators of fermion interactions, which are attributed to the quantum gravity. In this letter, recalling the minimal dynamical symmetry-breaking mechanism, we show that it is energetically favorable for the top quark to acquire its mass via spontaneous symmetry breaking, whereas other fermions acquire their masses via explicit symmetry breaking.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-01-16T12:03:44Z</published>
+    <arxiv:comment>13 pages, the published version in Phys. Lett. B 721 (2013) 347. arXiv admin note: text overlap with arXiv:1110.1317</arxiv:comment>
+    <arxiv:primary_category term="hep-ph"/>
+    <arxiv:journal_ref>Physics Letters B 721 (2013) 347-352</arxiv:journal_ref>
+    <author>
+      <name>She-Sheng Xue</name>
+    </author>
+    <arxiv:doi>10.1016/j.physletb.2013.03.034</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physletb.2013.03.034" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1308.6486v2</id>
+    <title>Higgs Boson and Top-Quark Masses and Parity-Symmetry Restoration</title>
+    <updated>2013-10-22T17:31:56Z</updated>
+    <link href="https://arxiv.org/abs/1308.6486v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1308.6486v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent ATLAS and CMS experiments show the first observations of a new particle in the search for the Standard Model Higgs boson at the LHC. We revisit the scenario that high-dimensional operators of fermions must be present due to the theoretical inconsistency of the fundamental cutoff (quantum gravity) with the parity-violating gauge symmetry of the Standard Model. Studying the four-fermion interaction of the third quark family, we show that at an intermediate energy threshold E\approx 4.27 TeV for the four-fermion coupling being larger than a critical value, the spontaneous symmetry-breaking phase transits to the strong-coupling symmetric phase where composite Dirac fermions form fully preserving the chiral gauge symmetry of the Standard Model and the parity-symmetry is restored. Under this circumstance, we perform the standard analysis of renormalization-group equations of the Standard Model in the spontaneous symmetry-breaking phase. As a result, the Higgs boson mass m_H\approx 126.7 GeV and top-quark mass m_t\approx 172.7 GeV are obtained without drastically fine-tuning the four-fermion coupling.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2013-08-29T14:51:54Z</published>
+    <arxiv:comment>11 pages, 2 figures. the final version to appear in Phys. Lett. B. arXiv admin note: substantial text overlap with arXiv:1301.4254</arxiv:comment>
+    <arxiv:primary_category term="hep-ph"/>
+    <arxiv:journal_ref>Physics Letters B727 (2013) 308</arxiv:journal_ref>
+    <author>
+      <name>She-Sheng Xue</name>
+    </author>
+    <arxiv:doi>10.1016/j.physletb.2013.10.024</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physletb.2013.10.024" title="doi"/>
+  </entry>
+</feed>

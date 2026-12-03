@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/gzWQ38M1yGMgfGFkd/BEE60oe3E</id>
+  <title>arXiv Query: search_query=all:"observation of gravitational waves from a binary black hole merger"&amp;id_list=&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T07:10:29Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22observation+of+gravitational+waves+from+a+binary+black+hole+merger%22&amp;start=0&amp;max_results=10&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>4</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2010.07244v2</id>
+    <title>Reproducing GW150914: the first observation of gravitational waves from a binary black hole merger</title>
+    <updated>2021-03-02T16:19:04Z</updated>
+    <link href="https://arxiv.org/abs/2010.07244v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2010.07244v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In 2016, LIGO and Virgo announced the first observation of gravitational waves from a binary black hole merger, known as GW150914. To establish the confidence of this detection, large-scale scientific workflows were used to measure the event's statistical significance. They used code written by the LIGO/Virgo and were executed on the LIGO Data Grid. The codes are publicly available, but there has not yet been an attempt to directly reproduce the results, although several analyses have replicated the analysis, confirming the detection. We attempt to reproduce the result presented in the GW150914 discovery paper using publicly available code on the Open Science Grid. We show that we can reproduce the main result but we cannot exactly reproduce the LIGO analysis as the original data set used is not public. We discuss the challenges we encountered and make recommendations for scientists who wish to make their work reproducible.</summary>
+    <category term="cs.DC" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.IM" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-10-14T17:06:16Z</published>
+    <arxiv:comment>11 pages, 3 figures, 2 tables, 1 listing. Revised version accepted by IEEE Computing in Science and Engineering. Code available from https://doi.org/10.5281/zenodo.4085984 and data available from http://dx.doi.org/10.21227/c634-qh33</arxiv:comment>
+    <arxiv:primary_category term="cs.DC"/>
+    <author>
+      <name>Duncan A. Brown</name>
+    </author>
+    <author>
+      <name>Karan Vahi</name>
+    </author>
+    <author>
+      <name>Michela Taufer</name>
+    </author>
+    <author>
+      <name>Von Welch</name>
+    </author>
+    <author>
+      <name>Ewa Deelman</name>
+    </author>
+    <arxiv:doi>10.1109/MCSE.2021.3059232</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1109/MCSE.2021.3059232" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1602.03837v1</id>
+    <title>Observation of Gravitational Waves from a Binary Black Hole Merger</title>
+    <updated>2016-02-11T19:26:44Z</updated>
+    <link href="https://arxiv.org/abs/1602.03837v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1602.03837v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>On September 14, 2015 at 09:50:45 UTC the two detectors of the Laser Interferometer Gravitational-Wave Observatory simultaneously observed a transient gravitational-wave signal. The signal sweeps upwards in frequency from 35 to 250 Hz with a peak gravitational-wave strain of $1.0 \times 10^{-21}$. It matches the waveform predicted by general relativity for the inspiral and merger of a pair of black holes and the ringdown of the resulting single black hole. The signal was observed with a matched-filter signal-to-noise ratio of 24 and a false alarm rate estimated to be less than 1 event per 203 000 years, equivalent to a significance greater than 5.1 σ. The source lies at a luminosity distance of $410^{+160}_{-180}$ Mpc corresponding to a redshift $z = 0.09^{+0.03}_{-0.04}$. In the source frame, the initial black hole masses are $36^{+5}_{-4} M_\odot$ and $29^{+4}_{-4} M_\odot$, and the final black hole mass is $62^{+4}_{-4} M_\odot$, with $3.0^{+0.5}_{-0.5} M_\odot c^2$ radiated in gravitational waves. All uncertainties define 90% credible intervals.These observations demonstrate the existence of binary stellar-mass black hole systems. This is the first direct detection of gravitational waves and the first observation of a binary black hole merger.</summary>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.HE" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-02-11T19:26:44Z</published>
+    <arxiv:comment>16 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="gr-qc"/>
+    <arxiv:journal_ref>Phys. Rev. Lett. 116, 061102 (2016)</arxiv:journal_ref>
+    <author>
+      <name> The LIGO Scientific Collaboration</name>
+    </author>
+    <author>
+      <name> the Virgo Collaboration</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevLett.116.061102</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevLett.116.061102" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1605.01209v2</id>
+    <title>Hunting for Dark Particles with Gravitational Waves</title>
+    <updated>2016-10-03T08:34:23Z</updated>
+    <link href="https://arxiv.org/abs/1605.01209v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1605.01209v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The LIGO observation of gravitational waves from a binary black hole merger has begun a new era in fundamental physics. If new dark sector particles, be they bosons or fermions, can coalesce into exotic compact objects (ECOs) of astronomical size, then the first evidence for such objects, and their underlying microphysical description, may arise in gravitational wave observations. In this work we study how the macroscopic properties of ECOs are related to their microscopic properties, such as dark particle mass and couplings. We then demonstrate the smoking gun exotic signatures that would provide observational evidence for ECOs, and hence new particles, in terrestrial gravitational wave observatories. Finally, we discuss how gravitational waves can test a core concept in general relativity: Hawking's area theorem.</summary>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="astro-ph.HE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-05-04T10:22:37Z</published>
+    <arxiv:comment>44 pages, 14 figures. Revised version to appear in JCAP</arxiv:comment>
+    <arxiv:primary_category term="hep-ph"/>
+    <author>
+      <name>Gian F. Giudice</name>
+    </author>
+    <author>
+      <name>Matthew McCullough</name>
+    </author>
+    <author>
+      <name>Alfredo Urbano</name>
+    </author>
+    <arxiv:doi>10.1088/1475-7516/2016/10/001</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1475-7516/2016/10/001" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1709.04880v1</id>
+    <title>Constraints and prospects on gravitational wave and neutrino emission using GW150914</title>
+    <updated>2017-09-14T17:10:18Z</updated>
+    <link href="https://arxiv.org/abs/1709.04880v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1709.04880v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The recent LIGO observation of gravitational waves from a binary black hole merger triggered several follow-up searches from both electromagnetic wave as well as neutrino observatories. Since in general, it is expected that all matter has been removed from the binary black hole environment long before the merger, no neutrino emission is expected from such mergers. Still, it remains interesting to test this hypothesis. The ratio of the energy emitted in neutrinos with respect to gravitational waves represents a useful parameter to constrain the environment of such astrophysical events. In addition to putting constraints by use of the non-detection of counterpart neutrinos, it is also possible to consider the diffuse neutrino flux measured by the IceCube observatory as the maximum contribution from an extrapolated full class of BBHs. Both methods currently lead to similar bounds on the fraction of energy that can be emitted in neutrinos. Nevertheless, combining both methods should allow to strongly constrain the source population in case of a future neutrino counterpart detection. The proposed approach can and will be applied to potential upcoming LIGO events, including binary neutron stars and black hole-neutron star mergers, for which a neutrino counterpart is expected.</summary>
+    <category term="astro-ph.HE" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-09-14T17:10:18Z</published>
+    <arxiv:comment>8 pages, 2 figures. In Proceedings of the 35th International Cosmic Ray Conference (ICRC2017), Busan, Korea</arxiv:comment>
+    <arxiv:primary_category term="astro-ph.HE"/>
+    <arxiv:journal_ref>PoS(ICRC2017)959</arxiv:journal_ref>
+    <author>
+      <name>Krijn D. de Vries</name>
+    </author>
+    <author>
+      <name>Gwenhaël de Wasseige</name>
+    </author>
+    <author>
+      <name>Jean-Marie Frère</name>
+    </author>
+    <author>
+      <name>Matthias Vereecken</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.96.083003</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.96.083003" title="doi"/>
+  </entry>
+</feed>

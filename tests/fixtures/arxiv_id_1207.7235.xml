@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/P35bzoqw/erNfA1lYsSsSq008ZQ</id>
+  <title>arXiv Query: search_query=&amp;id_list=1207.7235&amp;start=0&amp;max_results=10</title>
+  <updated>2026-12-03T07:10:38Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=1207.7235" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1207.7235v2</id>
+    <title>Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC</title>
+    <updated>2013-01-28T10:46:38Z</updated>
+    <link href="https://arxiv.org/abs/1207.7235v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1207.7235v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Results are presented from searches for the standard model Higgs boson in proton-proton collisions at sqrt(s) = 7 and 8 TeV in the Compact Muon Solenoid experiment at the LHC, using data samples corresponding to integrated luminosities of up to 5.1 inverse femtobarns at 7 TeV and 5.3 inverse femtobarns at 8 TeV. The search is performed in five decay modes: gamma gamma, ZZ, WW, tau tau, and b b-bar. An excess of events is observed above the expected background, with a local significance of 5.0 standard deviations, at a mass near 125 GeV, signalling the production of a new particle. The expected significance for a standard model Higgs boson of that mass is 5.8 standard deviations. The excess is most significant in the two decay modes with the best mass resolution, gamma gamma and ZZ; a fit to these signals gives a mass of 125.3 +/- 0.4 (stat.) +/- 0.5 (syst.) GeV. The decay to two photons indicates that the new particle is a boson with spin different from one.</summary>
+    <category term="hep-ex" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2012-07-31T13:27:18Z</published>
+    <arxiv:comment>Submitted to Phys. Lett. B</arxiv:comment>
+    <arxiv:primary_category term="hep-ex"/>
+    <arxiv:journal_ref>Phys. Lett. B 716 (2012) 30</arxiv:journal_ref>
+    <author>
+      <name> The CMS Collaboration</name>
+    </author>
+    <arxiv:doi>10.1016/j.physletb.2012.08.021</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physletb.2012.08.021" title="doi"/>
+  </entry>
+</feed>

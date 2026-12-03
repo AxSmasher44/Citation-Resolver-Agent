@@ -1,0 +1,160 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message": {
+  "DOI": "10.1103/physrevlett.116.061102",
+  "title": [
+   "Observation of Gravitational Waves from a Binary Black Hole Merger"
+  ],
+  "author": [
+   {
+    "given": "B.\u2009P.",
+    "family": "Abbott",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "LIGO"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "R.",
+    "family": "Abbott",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "LIGO"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "T.\u2009D.",
+    "family": "Abbott",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Louisiana State University"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "M.\u2009R.",
+    "family": "Abernathy",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "LIGO"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "F.",
+    "family": "Acernese",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Universit\u00e0 di Salerno"
+     },
+     {
+      "name": "INFN"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "K.",
+    "family": "Ackley",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "University of Florida"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "C.",
+    "family": "Adams",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "LIGO Livingston Observatory"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "T.",
+    "family": "Adams",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Universit\u00e9 Savoie Mont Blanc"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016,
+     2,
+     11
+    ]
+   ]
+  },
+  "type": "journal-article",
+  "container-title": [
+   "Physical Review Letters"
+  ],
+  "relation": {},
+  "score": 1,
+  "URL": "https://doi.org/10.1103/physrevlett.116.061102"
+ },
+ "_note": "trimmed: authors cut to 8, fields limited to what parse_items reads"
+}

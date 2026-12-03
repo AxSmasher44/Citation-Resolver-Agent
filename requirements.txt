@@ -1,0 +1,4 @@
+google-genai==3.7.0
+httpx==0.29.0
+pytest==9.2.0
+tzdata==2026.6
